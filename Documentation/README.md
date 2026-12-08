@@ -3,35 +3,30 @@
 Technical documentation for the ESP32-based
 Smart Waste Segregation System.
 
-## Project Overview
+## Documentation Index
 
-The system uses multiple sensors, embedded
-control logic, motor-driven segregation and
-a Wi-Fi dashboard to classify waste into
-wet, dry and metallic categories.
+| Document | Description |
+|---|---|
+| [Project Report](Project-Report.pdf) | Academic project report |
+| [Technical Overview](technical-overview.md) | Project architecture and objectives |
+| [Working Principle](working-principle.md) | Waste segregation operation |
+| [Components List](components-list.md) | Hardware and software requirements |
+| [Hardware Connections](hardware-connections.md) | ESP32 GPIO configuration |
+| [Software Design](software-design.md) | Firmware architecture and algorithm |
+| [Installation Guide](installation-guide.md) | Development environment setup |
+| [Troubleshooting](troubleshooting.md) | Known issues and limitations |
+| [Future Scope](future-scope.md) | Proposed improvements |
 
-## Project Objectives
+## Related Sections
 
-- Automated waste segregation
-- Reduction of manual waste sorting
-- Sensor-based waste classification
-- Automatic motor control
-- Real-time IoT monitoring
-- Waste composition analysis
-- Sustainable waste management
+- [Hardware Design](../Hardware/)
+- [ESP32 Source Code](../Source-Code/)
 
 ## Technology Stack
 
-- ESP32 Microcontroller
-- Arduino C++
-- IR Sensor
-- Inductive Proximity Sensor
-- Moisture Sensor
-- Stepper Motor
-- Servo Motor
-- Wi-Fi
-- HTML, CSS and JavaScript
-- JSON API
+ESP32, Arduino C++, IR Sensor, Inductive
+Proximity Sensor, Moisture Sensor, Stepper Motor,
+Servo Motor, Wi-Fi, HTML, CSS, JavaScript and JSON.
 
 ## Project Information
 
@@ -41,6 +36,7 @@ wet, dry and metallic categories.
 | Domain | Embedded Systems and IoT |
 | Project Type | Academic Mini Project |
 | Academic Year | 2025-26 |
+| Institution | AISSMS IOIT, Pune |
 | Department | Electronics and Telecommunication |
 
 ## Sustainable Development Goals
@@ -48,14 +44,11 @@ wet, dry and metallic categories.
 - SDG 11: Sustainable Cities and Communities
 - SDG 12: Responsible Consumption and Production
 
-## Related Sections
-
-- [Hardware Design](../Hardware/)
-- [ESP32 Firmware](../Source-Code/)
-
 ## Validation Status
 
-The documentation describes the project design
-and revised firmware. Compilation, sensor
-calibration and hardware validation remain
-necessary.
+The repository contains the project documentation
+and revised firmware.
+
+Compilation, electrical compatibility, sensor
+calibration and physical prototype validation
+remain necessary.

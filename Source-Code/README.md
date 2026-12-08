@@ -1,49 +1,82 @@
-# ESP32 Source Code
+# ESP32 Firmware
 
 ## Overview
 
-This directory contains the firmware documentation
-for the Smart Waste Segregation System.
+The firmware implements sensor-based waste
+classification, motor control and IoT monitoring
+using the ESP32 microcontroller.
 
-The system uses an ESP32 microcontroller to
-classify wet, dry and metallic waste and provide
-monitoring through a Wi-Fi web dashboard.
+## Technology Stack
 
-## Technologies
+| Technology | Purpose |
+|---|---|
+| ESP32 | Main controller |
+| Arduino C++ | Embedded programming |
+| ESP32Servo | Servo motor control |
+| WiFi.h | Wireless communication |
+| WebServer.h | HTTP web server |
+| HTML | Dashboard structure |
+| CSS | Dashboard styling |
+| JavaScript | Dynamic dashboard updates |
+| JSON | Data exchange |
 
-- ESP32
-- Arduino C++
-- ESP32Servo Library
-- WiFi Library
-- WebServer Library
-- HTML
-- CSS
-- JavaScript
-- Chart.js
-- JSON
+## Source Files
 
-## Firmware Modules
+| File | Description |
+|---|---|
+| [SmartWasteSegregation.ino](SmartWasteSegregation/SmartWasteSegregation.ino) | Main firmware and web dashboard |
+| [secrets.example.h](SmartWasteSegregation/secrets.example.h) | Wi-Fi configuration template |
 
-- IR-based waste detection
-- Inductive proximity sensing
+## Firmware Features
+
+- Wet, dry and metal waste classification
+- IR-based waste entry detection
+- Inductive metal detection
 - Analog moisture sensing
-- Stepper motor control
-- Servo motor control
-- Waste category counting
-- Buzzer feedback
-- ESP32 HTTP web server
-- Dashboard visualization
+- Stepper motor positioning
+- Servo-based waste dropping mechanism
+- Category-wise waste counters
+- Five-item software limit per category
+- Wi-Fi-based monitoring
+- ESP32-hosted web dashboard
+- JSON-based data API
+- Waste composition graphs
+- Browser-session event logs
+- TXT report export
+- Browser print-to-PDF support
 - Counter reset
 
-## Security
+## Firmware Improvements
 
-Wi-Fi credentials must be stored in a private
-secrets.h file and must not be committed to GitHub.
+- Private Wi-Fi credential management
+- Wi-Fi connection timeout
+- Single-item classification cycle
+- Metal detection priority
+- Last waste indicator correction
+- TXT report functionality
+- Dashboard connection status
+- Built-in graph visualization
 
-## Development Status
+## Wi-Fi Configuration
 
-The original firmware is undergoing review before
-publication.
+Copy secrets.example.h to secrets.h locally
+and configure your own network credentials.
 
-Compilation and hardware validation of revised
-firmware are pending.
+Never upload secrets.h to a public repository.
+
+## Limitations
+
+- Motor rotation settings require calibration.
+- Moisture readings require sensor calibration.
+- The software limit represents item count,
+  not actual physical bin fill level.
+- Counters are stored in volatile memory.
+- The web server does not implement authentication.
+- Use only on a trusted local network.
+- The revised firmware requires compilation
+  and prototype validation.
+
+## Project Status
+
+Revised academic prototype firmware.
+Hardware validation is pending.
